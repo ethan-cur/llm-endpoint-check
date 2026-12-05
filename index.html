@@ -127,9 +127,10 @@ python3 llm_endpoint_check.py --openai https://gateway.example.com/v1 --repeat 5
 </tbody>
 </table></markdown-accessiblity-table>
 <h2>Example: qcode.cc</h2>
-<p>qcode.cc uses separate prefixes for the two protocols (<code class="notranslate">/api</code> for Anthropic, <code class="notranslate">/openai</code> for OpenAI) and three hostnames (<code class="notranslate">api.</code>, <code class="notranslate">asia.</code>, <code class="notranslate">us.</code>):</p>
+<p>qcode.cc uses separate prefixes for three protocols (<code class="notranslate">/api</code> for Anthropic, <code class="notranslate">/openai</code> for OpenAI, <code class="notranslate">/gemini</code> for Google Gemini) and three hostnames (<code class="notranslate">api.</code>, <code class="notranslate">asia.</code>, <code class="notranslate">us.</code>):</p>
 <div class="highlight highlight-source-shell"><pre class="notranslate">python3 llm_endpoint_check.py --openai https://api.qcode.cc/openai/v1 \
   --responses https://api.qcode.cc/openai --anthropic https://api.qcode.cc/api</pre></div>
+<p>This tool does not yet have a <code class="notranslate">--gemini</code> flag. The Gemini prefix is <code class="notranslate">https://api.qcode.cc/gemini</code> (some clients need <code class="notranslate">https://api.qcode.cc/gemini/v1beta</code>); see the <a href="https://docs.qcode.cc/docs/getting-started/endpoints-and-api-paths" rel="nofollow">endpoint docs</a>.</p>
 <p>Without a key, <code class="notranslate">/openai/v1/models</code> returns a JSON 401, and the POST routes return an HTML landing page (by design, per the <a href="https://docs.qcode.cc/docs/getting-started/endpoints-and-api-paths" rel="nofollow">qcode docs</a>); with a key every check should be 200/400.</p>
 <h2>Privacy and safety</h2>
 <ul>

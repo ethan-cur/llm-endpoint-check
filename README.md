@@ -85,12 +85,14 @@ export LLM_API_KEY=...
 
 ## Example: qcode.cc
 
-qcode.cc uses separate prefixes for the two protocols (`/api` for Anthropic, `/openai` for OpenAI) and three hostnames (`api.`, `asia.`, `us.`):
+qcode.cc uses separate prefixes for three protocols (`/api` for Anthropic, `/openai` for OpenAI, `/gemini` for Google Gemini) and three hostnames (`api.`, `asia.`, `us.`):
 
 ```bash
 python3 llm_endpoint_check.py --openai https://api.qcode.cc/openai/v1 \
   --responses https://api.qcode.cc/openai --anthropic https://api.qcode.cc/api
 ```
+
+This tool does not yet have a `--gemini` flag. The Gemini prefix is `https://api.qcode.cc/gemini` (some clients need `https://api.qcode.cc/gemini/v1beta`); see the [endpoint docs](https://docs.qcode.cc/docs/getting-started/endpoints-and-api-paths).
 
 Without a key, `/openai/v1/models` returns a JSON 401, and the POST routes return an HTML landing page (by design, per the [qcode docs](https://docs.qcode.cc/docs/getting-started/endpoints-and-api-paths)); with a key every check should be 200/400.
 
