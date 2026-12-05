@@ -106,6 +106,7 @@ Without a key, `/openai/v1/models` returns a JSON 401, and the POST routes retur
 
 - [claude-code-config-generator](https://ethan-cur.github.io/claude-code-config-generator/): generate `ANTHROPIC_BASE_URL`, `settings.json` and Codex `config.toml` for any endpoint.
 - [claude-code-custom-base-url](https://ethan-cur.github.io/claude-code-custom-base-url/): guide and troubleshooting table in 5 languages.
+- [Setup cheat sheet in 11 languages](https://ethan-cur.github.io/claude-code-custom-base-url/guides/) (Claude Code, Codex CLI, Antigravity CLI, OpenCode; EN / 中文 / Türkçe / Tiếng Việt / 日本語 / Deutsch / Español / Indonesia / Русский / Português / 한국어), plus [Gemini](https://ethan-cur.github.io/claude-code-custom-base-url/gemini/), [OpenCode](https://ethan-cur.github.io/claude-code-custom-base-url/opencode/) and [Codex](https://ethan-cur.github.io/claude-code-custom-base-url/codex/) pages.
 
 ## Disclosure
 
